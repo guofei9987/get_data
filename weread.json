@@ -1,5 +1,5 @@
 {
-    "readDays": 1118,
+    "readDays": 1126,
     "preferCategory": [
         {
             "categoryId": 200000,
@@ -7,8 +7,8 @@
             "parentCategoryId": 200000,
             "parentCategoryTitle": "历史",
             "val": 100,
-            "readingTime": 704963,
-            "readingCount": 68,
+            "readingTime": 712581,
+            "readingCount": 69,
             "categoryType": 0
         },
         {
@@ -17,8 +17,8 @@
             "parentCategoryId": 300000,
             "parentCategoryTitle": "文学",
             "val": 93,
-            "readingTime": 656119,
-            "readingCount": 112,
+            "readingTime": 667321,
+            "readingCount": 111,
             "categoryType": 0
         },
         {
@@ -26,7 +26,7 @@
             "categoryTitle": "医学健康",
             "parentCategoryId": 2100000,
             "parentCategoryTitle": "医学健康",
-            "val": 46,
+            "val": 45,
             "readingTime": 326050,
             "readingCount": 34,
             "categoryType": 0
@@ -36,7 +36,7 @@
             "categoryTitle": "经济理财",
             "parentCategoryId": 1100000,
             "parentCategoryTitle": "经济理财",
-            "val": 34,
+            "val": 33,
             "readingTime": 240399,
             "readingCount": 30,
             "categoryType": 0
@@ -46,9 +46,9 @@
             "categoryTitle": "个人成长",
             "parentCategoryId": 1000000,
             "parentCategoryTitle": "个人成长",
-            "val": 33,
-            "readingTime": 234019,
-            "readingCount": 33,
+            "val": 32,
+            "readingTime": 234741,
+            "readingCount": 34,
             "categoryType": 0
         },
         {
@@ -56,7 +56,7 @@
             "categoryTitle": "童书",
             "parentCategoryId": 1300000,
             "parentCategoryTitle": "童书",
-            "val": 32,
+            "val": 31,
             "readingTime": 227852,
             "readingCount": 10,
             "categoryType": 0
@@ -66,8 +66,8 @@
             "categoryTitle": "影视原著",
             "parentCategoryId": 100000,
             "parentCategoryTitle": "精品小说",
-            "val": 29,
-            "readingTime": 208290,
+            "val": 30,
+            "readingTime": 220214,
             "readingCount": 16,
             "categoryType": 0
         },
@@ -85,25 +85,25 @@
     "readStat": [
         {
             "stat": "读过",
-            "counts": "489本",
+            "counts": "491本",
             "scheme": "weread://rctView?bundleName=readingRecord&moduleName=RNReadingRecordPage&underneathNavigationBar=1&hideNavigationBar=1&listType=1&style=0&initTabIndex=0"
         },
         {
             "stat": "读完",
-            "counts": "195本",
+            "counts": "196本",
             "scheme": "weread://subscribedBooks?selectTab=0&selectChildrenTab=3"
         },
         {
             "stat": "阅读",
-            "counts": "1118天",
+            "counts": "1126天",
             "scheme": "weread://dataCenter?showSummary=1"
         },
         {
             "stat": "笔记",
-            "counts": "680条",
+            "counts": "684条",
             "scheme": "weread://note?rn=1"
         }
     ],
-    "totalReadTime": 4159585,
-    "totalReadTime_str": "1155小时"
+    "totalReadTime": 4180256,
+    "totalReadTime_str": "1161小时"
 }
