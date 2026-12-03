@@ -6,6 +6,6 @@
 
 结果示例：
 - https://www.guofei.site/steam.html
-- https://www.guofei.site/get_data/steam_data.json
+- https://www.guofei.site/get_data/steam.json
 - https://www.guofei.site/get_data/achievement.json
 - https://www.guofei.site/get_data/weread.json

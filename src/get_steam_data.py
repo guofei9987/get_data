@@ -66,16 +66,16 @@ def get_achievement_stats(steam_id, app_id):
 
 
 # %%获取成就需要每个游戏单独请求，为提高效率/减少报错，对于时长不变的不做更新
-json_filename = "steam_data.json"
+json_filename = "steam.json"
 
 
 def get_steam_old_data(json_filename):
     # 上次保存在 json 中的数据
     steam_data_old = dict()
     try:
-        with open(json_filename, "r") as f:
+        with open(json_filename, "r", encoding="utf-8") as f:
             steam_data_json = json.load(f)
-            for game_one_old in steam_data_json:
+            for game_one_old in steam_data_json["games"]:
                 steam_data_old[game_one_old['name']] = game_one_old
     except FileNotFoundError:
         steam_data_old = {}
@@ -133,17 +133,16 @@ for my_games_one in my_games_sorted:
         "achieved_str": f"{achieved}/{total_achievements}",
         "playtime_forever_str": f"{hours}小时 {minutes}分钟"})
 
-with open(json_filename, "w") as f:
-    json.dump(my_games_data, f, ensure_ascii=False, indent=4)
-
 # %% 总的统计数据
 total_games = sum(1 for i in my_games_sorted)
 total_playtime = sum(i['playtime_forever'] for i in my_games_sorted)
 hours = round(total_playtime / 60)
-with open("steam_data_total.json", "w") as f:
-    # 不统计分钟了
+with open(json_filename, "w", encoding="utf-8") as f:
     json.dump({
-        "total_games": total_games
-        , "total_playtime": total_playtime
-        , 'total_playtime_str': f"{hours}小时"}
-        , f, ensure_ascii=False, indent=4)
+        "summary": {
+            "total_games": total_games,
+            "total_playtime": total_playtime,
+            "total_playtime_str": f"{hours}小时"
+        },
+        "games": my_games_data
+    }, f, ensure_ascii=False, indent=4)
