@@ -1,5 +1,5 @@
 {
-    "readDays": 1126,
+    "readDays": 1129,
     "preferCategory": [
         {
             "categoryId": 200000,
@@ -7,7 +7,7 @@
             "parentCategoryId": 200000,
             "parentCategoryTitle": "历史",
             "val": 100,
-            "readingTime": 712581,
+            "readingTime": 713103,
             "readingCount": 69,
             "categoryType": 0
         },
@@ -36,9 +36,9 @@
             "categoryTitle": "经济理财",
             "parentCategoryId": 1100000,
             "parentCategoryTitle": "经济理财",
-            "val": 33,
-            "readingTime": 240399,
-            "readingCount": 30,
+            "val": 35,
+            "readingTime": 250645,
+            "readingCount": 31,
             "categoryType": 0
         },
         {
@@ -85,17 +85,17 @@
     "readStat": [
         {
             "stat": "读过",
-            "counts": "491本",
+            "counts": "493本",
             "scheme": "weread://rctView?bundleName=readingRecord&moduleName=RNReadingRecordPage&underneathNavigationBar=1&hideNavigationBar=1&listType=1&style=0&initTabIndex=0"
         },
         {
             "stat": "读完",
-            "counts": "196本",
+            "counts": "197本",
             "scheme": "weread://subscribedBooks?selectTab=0&selectChildrenTab=3"
         },
         {
             "stat": "阅读",
-            "counts": "1126天",
+            "counts": "1129天",
             "scheme": "weread://dataCenter?showSummary=1"
         },
         {
@@ -104,6 +104,6 @@
             "scheme": "weread://note?rn=1"
         }
     ],
-    "totalReadTime": 4180256,
-    "totalReadTime_str": "1161小时"
+    "totalReadTime": 4192461,
+    "totalReadTime_str": "1165小时"
 }
